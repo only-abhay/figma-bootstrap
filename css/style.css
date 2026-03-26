@@ -1,0 +1,145 @@
+.globe {
+  height: 44px;
+  width: 44px;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+p {
+  color: #475467;
+  font-size: 20px;
+}
+.navbt {
+  background-color: #6b46ff !important;
+  width: 151px;
+  height: 44px;
+}
+.form-nav {
+  width: 370px !important;
+  padding: 5px 80px 5px 15px !important;
+  border: 1px solid #d0d5dd !important;
+}
+.navse {
+  padding: 4px;
+  height: 24px;
+  width: 24px;
+}
+.create {
+  width: 149px;
+  height: 44px;
+  background-color: #f9f5ff;
+  color: #6b46ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 18px;
+  text-transform: uppercase;
+  margin-top: 100px;
+}
+.sec p {
+  color: #475467;
+}
+.navbt2 {
+  background-color: #6b46ff !important;
+  width: 200px;
+  height: 54px;
+  box-shadow: 0px 7px 19px 0px #6b46ff66;
+}
+.sec1 h5,
+.sec4 h5 {
+  color: #6b46ff;
+}
+.sec1 p,
+.sec4 p {
+  color: #475467;
+}
+.award {
+  background: url(../images/Ellipse\ 20.png);
+  background-repeat: no-repeat;
+  width: 75px;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.imm-3 {
+  border: 1px solid #d0d5dd;
+  padding: 30px 20px 30px 30px !important;
+}
+.imm-3:nth-child(2),
+.imm-4:nth-child(2) {
+  box-shadow:
+    rgba(14, 63, 126, 0.06) 0px 0px 0px 1px,
+    rgba(42, 51, 70, 0.03) 0px 1px 1px -0.5px,
+    rgba(42, 51, 70, 0.04) 0px 2px 2px -1px,
+    rgba(42, 51, 70, 0.04) 0px 3px 3px -1.5px,
+    rgba(42, 51, 70, 0.03) 0px 5px 5px -2.5px,
+    rgba(42, 51, 70, 0.03) 0px 10px 10px -5px,
+    rgba(42, 51, 70, 0.03) 0px 24px 24px -8px;
+  border: none;
+}
+.tck span {
+  background-color: #f4ebff;
+  width: 28px;
+  height: 28px;
+  display: inline-block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sec2 {
+  margin-top: 100px !important;
+}
+.navbt3,
+.navbt4 {
+  background-color: #6b46ff !important;
+  width: 180px;
+  height: 40px;
+}
+.imm-4 span {
+  color: #6b46ff;
+  font-weight: 500;
+}
+.imm-4 {
+  border: 1px solid #d0d5dd;
+  padding: 60px 0px 40px 20px !important;
+}
+.but-sec3 {
+  width: 55px !important;
+  height: 55px;
+  right: -10px;
+}
+.imm-4 {
+  margin-right: 20px;
+}
+.award2 {
+  width: 48px;
+  height: 48px;
+}
+.navbt5 {
+  border: 1px solid grey !important;
+}
+.navbt6 {
+  background-color: #6b46ff !important;
+  width: 144px;
+  height: 40px;
+}
+.concode {
+  top: 10px;
+  left: 10px;
+}
+.navbt7 {
+  background-color: #6b46ff !important;
+  width: 100px;
+  height: 43.2px;
+}
+.inpbox {
+  border: 1px solid grey;
+  padding-left: 73px !important;
+}
+.sec6-1 {
+  margin-top: 166px !important;
+}

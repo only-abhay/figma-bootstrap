@@ -1,0 +1,141 @@
+@media only screen and (min-width: 350px) and (max-width: 450px) {
+  .navimg {
+    width: 150px;
+    height: auto;
+  }
+  .imm-3-parent {
+    display: block !important;
+  }
+  .coni-sec3 {
+    margin-left: 0px;
+  }
+  .sec4-dis {
+    display: block !important;
+  }
+  .sec4-dis2 {
+    display: block !important;
+  }
+  .section5 h1 {
+    font-size: 20px !important;
+  }
+  .but-sec3 {
+    display: none !important;
+  }
+  .img-chn1 {
+    width: 156px;
+  }
+  .img-chn2 {
+    width: 108px;
+  }
+  .app-img {
+    width: 130px;
+  }
+  .navbt7 {
+    margin-top: 15px;
+  }
+  .navbt5,
+  .navbt6 {
+    font-size: 10px !important;
+  }
+}
+@media only screen and (min-width: 200px) and (max-width: 349px) {
+  .navimg {
+    width: 100px;
+    height: auto;
+  }
+  .imm-3-parent {
+    display: block !important;
+  }
+  .but-sec3 {
+    display: none !important;
+  }
+  .sec4-dis {
+    display: block !important;
+  }
+  .sec4-dis2 {
+    display: block !important;
+  }
+  .section5 h1 {
+    font-size: 15px !important;
+  }
+  .navbt5,
+  .navbt6 {
+    font-size: 10px !important;
+  }
+  .app-img {
+    width: 130px;
+  }
+  .img-chn1 {
+    width: 156px;
+  }
+  .img-chn2 {
+    width: 108px;
+  }
+}
+@media only screen and (min-width: 451px) and (max-width: 749px) {
+  .imm-3-parent {
+    display: block !important;
+  }
+  .but-sec3 {
+    display: none !important;
+  }
+  .sec4-dis {
+    display: block !important;
+  }
+  .sec4-dis2 {
+    display: block !important;
+  }
+  .section5 h1 {
+    font-size: 25px !important;
+  }
+  .img-chn1 {
+    width: 234px;
+  }
+  .img-chn2 {
+    width: 162px;
+  }
+}
+@media only screen and (min-width: 750px) and (max-width: 1024px) {
+  .imm-3-parent {
+    display: block !important;
+  }
+  .but-sec3 {
+    display: none !important;
+  }
+  .sec4-dis {
+    display: block !important;
+  }
+  .sec4-dis2 {
+    display: block !important;
+  }
+  .section5 h1 {
+    font-size: 30px !important;
+  }
+  .img-chn1 {
+    width: 234px;
+  }
+  .img-chn2 {
+    width: 162px;
+  }
+}
+@media only screen and (min-width: 1025px) and (max-width: 1400px) {
+  .img-chn1 {
+    width: 234px;
+  }
+  .img-chn2 {
+    width: 162px;
+  }
+}
+@media (min-width: 750px) {
+  .sec h1 {
+    font-size: 50px !important;
+  }
+  .but-sec3 {
+    display: none;
+  }
+}
+@media (min-width: 1170px) {
+  .sec h1 {
+    font-size: 60px !important;
+  }
+}
